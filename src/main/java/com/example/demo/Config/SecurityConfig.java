@@ -34,7 +34,7 @@ public class SecurityConfig {
     }
     
     @Bean
-    public UserDetailsService userDetailsService() {
+    public UserDetailsService userDetailsService() {git init
         UserDetails user = User.withUsername("test")
                 .password("123456")
                 .roles("USER")
